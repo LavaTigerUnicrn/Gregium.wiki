@@ -2,6 +2,8 @@
 
 *Gregium is a library made of a multitude of different smaller modules capable of easily handling many different tasks for your convenience*
 
+If you need help on anything, have ideas, or found any bugs with Gregium feel free to join the [Discord](https://discord.gg/SeKhDF4m5W) for assistance or submit an issue to the repository
+
 ## Quick Start
 
 Install Command:
@@ -17,3 +19,6 @@ In the case that some modules are missing in Gregium (such a `blessed` for Windo
 > python -m gregium --verify
 
 ## Table of Contents
+
+- AI
+  - [LLM](../LLM)
