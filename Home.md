@@ -21,4 +21,4 @@ In the case that some modules are missing in Gregium (such a `blessed` for Windo
 ## Table of Contents
 
 - AI
-  - [LLM](../LLM)
+  - [LLM](LLM)
