@@ -1,5 +1,7 @@
 # Gregium
 
+> **THIS WIKI IS A WIP AND IS SUBJECT TO GREAT CHANGE**
+
 *Gregium is a library made of a multitude of different smaller modules capable of easily handling many different tasks for your convenience*
 
 If you need help on anything, have ideas, or found any bugs with Gregium feel free to join the [Discord](https://discord.gg/SeKhDF4m5W) for assistance or submit an issue to the repository
