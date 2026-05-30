@@ -22,6 +22,8 @@ In the case that some modules are missing in Gregium (such a `blessed` for Windo
 
 > python -m gregium --verify
 
+It should be noted that large libraries, such as torch, realtimestt, and realtimetts (which both use torch) will not be installed by default nor by the verify, and must be installed manually, although error messages will say as such.
+
 ## Table of Contents
 
 - AI
